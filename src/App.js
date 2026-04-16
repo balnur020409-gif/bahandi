@@ -5,7 +5,6 @@ import PostList from './components/PostList';
 import Footer from './components/Footer';
 import OrderForm from './components/OrderForm';
 import './assets/styles/style.css';
-
 function App() {
   const [cartItems, setCartItems] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
